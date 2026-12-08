@@ -1,0 +1,1250 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: nlme 3.1-165\n"
+"Report-Msgid-Bugs-To: bugs.r-project.org\n"
+"POT-Creation-Date: 2026-03-27 15:43\n"
+"PO-Revision-Date: 2026-04-25 10:36+0000\n"
+"Last-Translator: Riva Quiroga <riva.dev@proton.me>\n"
+"Language-Team: none\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
+
+msgid "not implemented for \"nlme\" objects"
+msgstr "no implementado para objetos \"nlme\""
+
+msgid "not implemented for multiple levels of nesting"
+msgstr "no implementado para múltiples niveles de anidamiento"
+
+msgid "individual %s was not used in the fit"
+msgstr "el %s individual no se utilizó en el ajuste"
+
+msgid "not implemented for uncorrelated errors"
+msgstr "no implementado para errores no correlacionados"
+
+msgid "not implemented for correlation structures without a grouping factor"
+msgstr ""
+"no implementado para estructuras de correlación sin un factor de agrupamiento"
+
+msgid "do not know how to calculate correlation matrix of %s object"
+msgstr "se desconoce cómo calcular la matriz de correlación del objeto %s"
+
+msgid "\"corStruct\" object must have a \"fixed\" attribute"
+msgstr "el objeto \"corStruct\" debe tener un atributo \"fixed\""
+
+msgid "do not know how to obtain parameters of %s object"
+msgstr "no se sabe cómo obtener los parámetros del objeto %s"
+
+msgid "cannot change the length of the parameter of a \"corStruct\" object"
+msgstr ""
+"no se puede cambiar la longitud del parámetro de un objeto \"corStruct\""
+
+msgid ""
+"'sumLenSq := sum(table(groups)^2)' = %g is too large.\n"
+" Too large or no groups in your correlation structure?"
+msgstr ""
+"'sumLenSq := sum(table(groups)^2)' = %g es demasiado grande.\n"
+" ¿Demasiado grande o no hay grupos en su estructura de correlación?"
+
+msgid "cannot change 'form'"
+msgstr "no se puede cambiar 'form'"
+
+msgid "need data to calculate covariate of \"corStruct\" object"
+msgstr ""
+"se necesitan datos para calcular la covariable del objeto \"corStruct\""
+
+msgid "cannot change the length of the parameter of a \"corSymm\" object"
+msgstr "no se puede cambiar la longitud del parámetro de un objeto \"corSymm\""
+
+msgid "covariate must have unique values within groups for \"corSymm\" objects"
+msgstr ""
+"la covariable debe tener valores únicos dentro de los grupos para los "
+"objetos \"corSymm\""
+
+msgid ""
+"unique values of the covariate  for \"corSymm\" objects must be a sequence "
+"of consecutive integers"
+msgstr ""
+"los valores únicos de la covariable para los objetos \"corSymm\" deben ser "
+"una secuencia de números enteros consecutivos"
+
+msgid "initial value for \"corSymm\" parameters of wrong dimension"
+msgstr ""
+"valor inicial para parámetros de \"corSymm\" tiene dimensión incorrecta"
+
+msgid "initial values for \"corSymm\" must be between -1 and 1"
+msgstr "los valores iniciales para \"corSymm\" deben estar entre -1 y 1"
+
+msgid ""
+"initial values for \"corSymm\" do not define a positive-definite correlation "
+"structure"
+msgstr ""
+"los valores iniciales para \"corSymm\" no definen una estructura de "
+"correlación definida positiva"
+
+msgid "cannot change the length of the parameter of a \"corNatural\" object"
+msgstr ""
+"no se puede cambiar la longitud del parámetro de un objeto \"corNatural\""
+
+msgid ""
+"covariate must have unique values within groups for \"corNatural\" objects"
+msgstr ""
+"la covariable debe tener valores únicos dentro de los grupos para los "
+"objetos \"corNatural\""
+
+msgid ""
+"unique values of the covariate for \"corNatural\" objects must be a sequence "
+"of consecutive integers"
+msgstr ""
+"los valores únicos de la covariable para los objetos \"corNatural\" deben "
+"ser una secuencia de números enteros consecutivos"
+
+msgid "initial value for \"corNatural\" parameters of wrong dimension"
+msgstr ""
+"valor inicial para parámetros de \"corNatural\" tiene dimensión incorrecta"
+
+msgid "initial values for \"corNatural\" must be between -1 and 1"
+msgstr "los valores iniciales para \"corNatural\" deben estar entre -1 y 1"
+
+msgid ""
+"initial values for \"corNatural\" do not define a positive-definite "
+"correlation structure"
+msgstr ""
+"los valores iniciales para \"corNatural\" no definen una estructura de "
+"correlación definida positiva"
+
+msgid "parameter in AR(1) structure must be between -1 and 1"
+msgstr "el parámetro en la estructura AR(1) debe estar entre -1 y 1"
+
+msgid "'sumLenSq' = %g is too large (larger than maximal integer)"
+msgstr "'sumLenSq' = %g es demasiado grande (mayor que el entero máximo)"
+
+msgid "cannot change the length of the parameter of a \"corAR1\" object"
+msgstr "no se puede cambiar la longitud del parámetro de un objeto \"corAR1\""
+
+msgid "covariate must have unique values within groups for \"corAR1\" objects"
+msgstr ""
+"la covariable debe tener valores únicos dentro de los grupos para los "
+"objetos \"corAR1\""
+
+msgid "parameter in CAR(1) structure must be between 0 and 1"
+msgstr "el parámetro en la estructura CAR(1) debe estar entre 0 y 1"
+
+msgid "cannot change the length of the parameter of a \"corCAR1\" object"
+msgstr "no se puede cambiar la longitud del parámetro de un objeto \"corCAR1\""
+
+msgid "covariate must have unique values within groups for \"corCAR1\" objects"
+msgstr ""
+"la covariable debe tener valores únicos dentro de los grupos para los "
+"objetos \"corCAR1\""
+
+msgid "autoregressive order must be a non-negative integer"
+msgstr "el orden autorregresivo debe ser un número entero no negativo"
+
+msgid "moving average order must be a non-negative integer"
+msgstr "el orden de la media móvil debe ser un número entero no negativo"
+
+msgid "at least one of 'p' and 'q' must be > 0"
+msgstr "al menos uno de 'p' y 'q' debe ser > 0"
+
+msgid "initial value for parameter of wrong length"
+msgstr "valor inicial para parámetro de longitud incorrecta"
+
+msgid "parameters in ARMA structure must be < 1 in absolute value"
+msgstr "los parámetros en la estructura ARMA deben ser < 1 en valor absoluto"
+
+msgid "'object' has not been Initialize()d"
+msgstr "'object' no ha sido inicializado (Initialize())"
+
+msgid "cannot change the length of the parameter of a \"corARMA\" object"
+msgstr "no se puede cambiar la longitud del parámetro de un objeto \"corARMA\""
+
+msgid ""
+"covariate must have unique integer values within groups for \"corARMA\" "
+"objects"
+msgstr ""
+
+msgid "\"corARMA\" order (%g, %g) exceeds maximum lag in data (%g)"
+msgstr ""
+
+msgid "parameter in \"corCompSymm\" structure must be < 1 in absolute value"
+msgstr ""
+"el parámetro en la estructura \"corCompSymm\" debe ser < 1 en valor absoluto"
+
+msgid "cannot change the length of the parameter of a \"corCompSymm\" object"
+msgstr ""
+"no se puede cambiar la longitud del parámetro de un objeto \"corCompSymm\""
+
+msgid "initial value in \"corCompSymm\" must be greater than %s"
+msgstr "el valor inicial en \"corCompSymm\" debe ser mayor que %s"
+
+msgid "cannot change the length of the parameter after initialization"
+msgstr ""
+"no se puede cambiar la longitud del parámetro después de la inicialización"
+
+msgid "need data to calculate covariate"
+msgstr "necesita datos para calcular la covariable"
+
+msgid "cannot have zero distances in \"corSpatial\""
+msgstr "no puede haber distancias cero en \"corSpatial\""
+
+msgid "'range' must be > 0 in \"corSpatial\" initial value"
+msgstr "'range' debe ser > 0 en el valor inicial de \"corSpatial\""
+
+msgid "initial value for \"corSpatial\" parameters of wrong dimension"
+msgstr ""
+"valor inicial para parámetros de \"corSpatial\" tiene dimensión incorrecta"
+
+msgid "initial value of nugget ratio must be between 0 and 1"
+msgstr "el valor inicial de la proporción de nugget debe estar entre 0 y 1"
+
+msgid "'range' must be > 0 in \"corLin\" initial value"
+msgstr "'range' debe ser > 0 en el valor inicial de \"corLin\""
+
+msgid ""
+"initial value for 'range' less than minimum distance. Setting it to 1.1 * "
+"min(distance)"
+msgstr ""
+"valor inicial para 'range' menor que la distancia mínima. Configurándolo en "
+"1,1 * min(distance)"
+
+msgid "initial value for \"corLin\" parameters of wrong dimension"
+msgstr "valor inicial para parámetros de \"corLin\" tiene dimensión incorrecta"
+
+msgid "range must be > 0 in \"corSpher\" initial value"
+msgstr "el rango debe ser > 0 en el valor inicial \"corSpher\""
+
+msgid "initial value for \"corSpher\" parameters of wrong dimension"
+msgstr ""
+"valor inicial para parámetros de \"corSpher\" tiene dimensión incorrecta"
+
+msgid "model must be a formula of the form \"resp ~ pred\""
+msgstr "el modelo debe ser una fórmula de la forma \"resp ~ pred\""
+
+msgid "offset() terms are not supported"
+msgstr "los términos de offset() no son compatibles"
+
+msgid "no coefficients to fit"
+msgstr "no hay coeficientes que ajustar"
+
+msgid "maximum number of iterations reached without convergence"
+msgstr "número máximo de iteraciones alcanzado sin convergencia"
+
+msgid "computed \"gls\" fit is singular, rank %s"
+msgstr "el ajuste \"gls\" calculado es singular, rango %s"
+
+msgid "object must inherit from class %s"
+msgstr "el objeto debe heredar de la clase %s"
+
+msgid "'Terms' must be between 1 and %d"
+msgstr "'Terms' debe estar entre 1 y %d"
+
+msgid "terms can only be integers or characters"
+msgstr "los términos sólo pueden ser números enteros o caracteres"
+
+msgid "data in %s call must evaluate to a data frame"
+msgstr "los datos en la llamada %s deben evaluarse como un data frame"
+
+msgid ""
+"%s without \"primary\" can only be used with fits of \"groupedData\" objects"
+msgstr ""
+"%s sin \"primary\" solo se puede usar con ajustes de \"groupedData\" objetos"
+
+msgid "only one level allowed for predictions"
+msgstr "solo se permite un nivel para predicciones"
+
+msgid "%s and %s must have the same group levels"
+msgstr "%s y %s deben tener los mismos niveles de grupo"
+
+msgid "wrong group levels"
+msgstr "niveles de grupo incorrectos"
+
+msgid "cannot get confidence intervals on var-cov components: %s"
+msgstr ""
+"no se pueden obtener intervalos de confianza en los componentes var-cov: %s"
+
+msgid "need an object with call component"
+msgstr "se requiere un objeto con componente de llamada (call)"
+
+msgid "'nint' is not consistent with 'breaks'"
+msgstr "'nint' no es consistente con 'breaks'"
+
+msgid "Within-group std. dev. must be a positive numeric value"
+msgstr ""
+"Desvío estándar \"dentro\" de los grupos (within) debe ser un valor numérico "
+"positivo"
+
+msgid "'object' must be a formula"
+msgstr "'object' debe ser una fórmula"
+
+msgid "model formula must be of the form \"resp ~ pred\""
+msgstr "la fórmula del modelo debe tener la forma \"resp ~ pred\""
+
+msgid "'data' must be given explicitly to use 'nls' to get initial estimates"
+msgstr ""
+"'data' debe darse explícitamente para usar 'nls' para obtener estimaciones "
+"iniciales"
+
+msgid "no initial values for model parameters"
+msgstr "no hay valores iniciales para los parámetros del modelo"
+
+msgid "starting estimates must have names when 'params' is missing"
+msgstr "las estimaciones iniciales deben tener nombres cuando falta 'params'"
+
+msgid "'params' must be a formula or list of formulae"
+msgstr "'params' debe ser una fórmula o lista de fórmulas"
+
+msgid "formulae in 'params' must be of the form \"parameter ~ expr\""
+msgstr "las fórmulas en 'params' deben tener la forma \"parameter ~ expr\""
+
+msgid "step halving factor reduced below minimum in NLS step"
+msgstr ""
+"factor de reducción a la mitad del paso reducido por debajo del mínimo en el "
+"paso NLS"
+
+msgid "cannot calculate REML log-likelihood for \"gnls\" objects"
+msgstr ""
+"no se puede calcular la probabilidad logarítmica REML para objetos \"gnls\""
+
+msgid "first argument to 'groupedData' must be a two-sided formula"
+msgstr "el primer argumento de 'groupedData' debe ser una fórmula de dos caras"
+
+msgid "right-hand side of first argument must be a conditional expression"
+msgstr ""
+"el lado derecho del primer argumento debe ser una expresión condicional"
+
+msgid "first argument to 'nfGroupedData' must be a two-sided formula"
+msgstr ""
+"el primer argumento de 'nfGroupedData' debe ser una fórmula de dos caras"
+
+msgid "only one level of grouping allowed"
+msgstr "sólo se permite un nivel de agrupación"
+
+msgid "second argument to 'groupedData' must inherit from data.frame"
+msgstr "el segundo argumento de 'groupedData' debe heredar de data.frame"
+
+msgid "first argument to 'nmGroupedData' must be a two-sided formula"
+msgstr ""
+"el primer argumento de 'nmGroupedData' debe ser una fórmula de dos lados"
+
+msgid "single group not supported -- use groupedData()"
+msgstr "no se admite un solo grupo: use groupedData()"
+
+msgid "'subset' ignored with single grouping factor"
+msgstr "'subset' ignorado con un solo factor de agrupación"
+
+msgid "'subset' must be a list"
+msgstr "'subset' debe ser una lista"
+
+msgid "undefined group declared in 'subset'"
+msgstr "grupo no definido declarado en 'subset'"
+
+msgid "only one display level allowed"
+msgstr "solo se permite un nivel de visualización"
+
+msgid "undefined display level %s for %s"
+msgstr "nivel de visualización no definido %s para %s"
+
+msgid "undefined collapsing level %s for %s"
+msgstr "nivel de colapso indefinido %s para %s"
+
+msgid ""
+"collapsing level cannot be smaller than display level; setting it to the "
+"display level"
+msgstr ""
+"el nivel de colapso no puede ser menor que el nivel de visualización; "
+"configurándolo al nivel de visualización"
+
+msgid "'preserve' must be a two-sided formula"
+msgstr "'preserve' debe ser una fórmula de dos lados"
+
+msgid "'asTable' cannot be used with multilevel grouped data"
+msgstr "'asTable' no se puede utilizar con datos agrupados multinivel"
+
+msgid "'asTable' can only be used with balanced 'groupedData' objects"
+msgstr ""
+"'asTable' solo se puede utilizar con objetos equilibrados 'groupedData'"
+
+msgid "'data' argument not used, but taken from groupedData object"
+msgstr "'data' argumento no utilizado, pero tomado del objeto groupedData"
+
+msgid "multiple levels not allowed"
+msgstr "no se permiten múltiples niveles"
+
+msgid "'data' must be a \"groupedData\" object if 'groups' argument is missing"
+msgstr ""
+"'data' debe ser un objeto \"groupedData\" si falta el argumento de 'groups'"
+
+msgid "'data' in %s call must evaluate to a data frame"
+msgstr "'data' en la llamada %s debe evaluarse como data frame"
+
+msgid "nonexistent groups requested in 'subset'"
+msgstr "grupos inexistentes solicitados en 'subset'"
+
+msgid "'subset' can only be character or integer"
+msgstr "'subset' sólo puede ser un carácter o un número entero"
+
+msgid "log-likelihood not available with NULL fits"
+msgstr "log-probabilidad no disponible con ajustes NULL"
+
+msgid "'form' must be a formula"
+msgstr "'form' debe ser una fórmula"
+
+msgid "'form' must be a one-sided formula"
+msgstr "'form' debe ser una fórmula unilateral"
+
+msgid "covariate must be a data frame"
+msgstr "la covariable debe ser un data frame"
+
+msgid "cannot do pairs of just one variable"
+msgstr "no se pueden hacer pares de una sola variable"
+
+msgid "'id' must be between 0 and 1"
+msgstr "'id' debe estar entre 0 y 1"
+
+msgid "'id' can only be a formula or numeric"
+msgstr "'id' sólo puede ser una fórmula o un número"
+
+msgid "'idLabels' of incorrect length"
+msgstr "'idLabels' de longitud incorrecta"
+
+msgid "'idLabels' can only be a formula or a vector"
+msgstr "'idLabels' sólo puede ser una fórmula o un vector"
+
+msgid "covariate must be numeric"
+msgstr "la covariable debe ser numérica"
+
+msgid "nonexistent group in 'newdata'"
+msgstr "grupo inexistente en 'newdata'"
+
+msgid "nonexistent group requested in 'subset'"
+msgstr "grupo inexistente solicitado en 'subset'"
+
+msgid "only residuals and random effects allowed"
+msgstr "solo se permiten residuos y efectos aleatorios"
+
+msgid "can only fit \"lmList\" objects with single grouping variable"
+msgstr ""
+"sólo se pueden ajustar objetos \"lmList\" con una única variable de "
+"agrupación"
+
+msgid "'lme.lmList' will redefine 'data'"
+msgstr "'lme.lmList' redefinirá 'data'"
+
+msgid "initial value for \"reStruct\" overwritten in 'lme.lmList'"
+msgstr "valor inicial para \"reStruct\" sobrescrito en 'lme.lmList'"
+
+msgid "fixed-effects model must be a formula of the form \"resp ~ pred\""
+msgstr ""
+"el modelo de efectos fijos debe ser una fórmula de la forma \"resp ~ pred\""
+
+msgid "incompatible lengths for 'random' and grouping factors"
+msgstr "longitudes incompatibles para 'random' y factores de agrupación"
+
+msgid "incompatible formulas for groups in 'random' and 'correlation'"
+msgstr "fórmulas incompatibles para grupos en 'random' y 'correlation'"
+
+msgid ""
+"cannot use smaller level of grouping for 'correlation' than for 'random'. "
+"Replacing the former with the latter."
+msgstr ""
+"no se puede utilizar un nivel de agrupación más pequeño para 'correlation' "
+"que para 'random'. Sustituyendo el primero por el segundo."
+
+msgid "fewer observations than random effects in all level %s groups"
+msgstr ""
+"menos observaciones que efectos aleatorios en todos los niveles %s grupos"
+
+msgid ""
+"%s problem, convergence error code = %s\n"
+"  message = %s"
+msgstr ""
+"%s problema, código de error de convergencia = %s\n"
+" mensaje = %s"
+
+msgid ""
+"maximum number of iterations (lmeControl(maxIter)) reached without "
+"convergence"
+msgstr ""
+"número máximo de iteraciones (lmeControl(maxIter)) alcanzado sin convergencia"
+
+msgid "terms must all have the same denominator DF"
+msgstr "todos los términos deben tener el mismo denominador DF"
+
+msgid "L may only involve fixed effects with the same denominator DF"
+msgstr "L sólo puede implicar efectos fijos con el mismo denominador DF"
+
+msgid "objects must inherit from classes %s, or %s"
+msgstr "los objetos deben heredar de las clases %s o %s"
+
+msgid ""
+"some fitted objects deleted because response differs from the first model"
+msgstr ""
+"algunos objetos ajustados eliminados porque la respuesta difiere del primer "
+"modelo"
+
+msgid "first model has a different response from the rest"
+msgstr "el primer modelo tiene una variable respuesta diferente al resto"
+
+msgid "all fitted objects must have the same estimation method"
+msgstr "todos los objetos ajustados deben tener el mismo método de estimación"
+
+msgid ""
+"fitted objects with different fixed effects. REML comparisons are not "
+"meaningful."
+msgstr ""
+"objetos ajustados con diferentes efectos fijos. Las comparaciones REML no "
+"tienen sentido."
+
+msgid "objects must have a \"call\" component or attribute"
+msgstr "los objetos deben tener un componente o atributo \"call\""
+
+msgid "all fitted objects must use the same number of observations"
+msgstr ""
+"todos los objetos ajustados deben utilizar el mismo número de observaciones"
+
+msgid "only single level allowed"
+msgstr "solo se permite un nivel"
+
+msgid ""
+"cannot get confidence intervals on var-cov components: %s\n"
+" Consider '%s'"
+msgstr ""
+"no se pueden obtener intervalos de confianza en los componentes var-cov: %s\n"
+" Considere '%s'"
+
+msgid "covariate must have a level attribute when groups are present"
+msgstr "la covariable debe tener un atributo de nivel cuando hay grupos"
+
+msgid "covariate must have a level attribute when 'id' is a formula"
+msgstr ""
+"la covariable debe tener un atributo de nivel cuando 'id' es una fórmula"
+
+msgid "covariate must have a level attribute when 'idLabels' is a formula"
+msgstr ""
+"la covariable debe tener un atributo de nivel cuando 'idLabels' es una "
+"fórmula"
+
+msgid "'form' must be a formula when not NULL"
+msgstr "'form' debe ser una fórmula cuando no es NULL"
+
+msgid "only single effects allowed in left side of 'form'"
+msgstr "sólo se permiten efectos individuales en el lado izquierdo de 'form'"
+
+msgid "%s is not a valid effect name"
+msgstr "%s no es un nombre de efecto válido"
+
+msgid "no effects allowed in right side of formula"
+msgstr "no se permiten efectos en el lado derecho de la fórmula"
+
+msgid "cannot evaluate groups for desired levels on 'newdata'"
+msgstr "no se pueden evaluar grupos para los niveles deseados en 'newdata'"
+
+msgid "'Id' must be between 0 and 1"
+msgstr "'Id' debe estar entre 0 y 1"
+
+msgid "augmentation of random effects only available for single level"
+msgstr "aumento de efectos aleatorios solo disponible para un solo nivel"
+
+msgid "no condensed linear model"
+msgstr "sin modelo lineal condensado"
+
+msgid "no fitted \"lme\" object"
+msgstr "no hay objeto \"lme\" ajustado"
+
+msgid "objects must have coefficients with same row names"
+msgstr "los objetos deben tener coeficientes con los mismos nombres de fila"
+
+msgid "only one level allowed in 'gapply'"
+msgstr "solo se permite un nivel en 'gapply'"
+
+msgid "'which' must be between 1 and %d"
+msgstr "'which' debe estar entre 1 y %d"
+
+msgid "'which' can only be character or integer"
+msgstr "'which' sólo puede ser un carácter o un número entero"
+
+msgid "formula(object) must return a formula"
+msgstr "fórmula(object) debe devolver una fórmula"
+
+msgid "'form' must be a two-sided formula"
+msgstr "'form' debe ser una fórmula de dos lados"
+
+msgid "only one level allowed in 'gsummary'"
+msgstr "solo se permite un nivel en 'gsummary'"
+
+msgid "'FUN' can only be a function or a list of functions"
+msgstr "'FUN' sólo puede ser una función o una lista de funciones"
+
+msgid "cannot omit grouping factor without 'form'"
+msgstr "no se puede omitir el factor de agrupación sin 'form'"
+
+msgid "no degrees of freedom for estimating std. dev."
+msgstr "sin grados de libertad para estimar desvío estándar"
+
+msgid ""
+"data argument to \"data.frame\" method for 'getGroups' does not make sense"
+msgstr ""
+"el argumento de datos del método \"data.frame\" para 'getGroups' no tiene "
+"sentido"
+
+msgid "invalid formula for groups"
+msgstr "fórmula no válida para grupos"
+
+msgid "'form' must have all components as formulas"
+msgstr "'form' debe tener todos los componentes como fórmulas"
+
+msgid "'form' can only be a formula, or a list of formulas"
+msgstr "'form' solo puede ser una fórmula o una lista de fórmulas"
+
+msgid "level of %s does not match formula %s"
+msgstr "el nivel de %s no coincide con la fórmula %s"
+
+msgid "'form' argument must be a formula"
+msgstr "el argumento 'form' debe ser una fórmula"
+
+msgid "at least two coefficients are needed"
+msgstr "se necesitan al menos dos coeficientes"
+
+msgid "no model variogram available with 'showModel = TRUE'"
+msgstr "no hay ningún modelo de variograma disponible con 'showModel = TRUE'"
+
+msgid "only residuals allowed"
+msgstr "solo se permiten residuos"
+
+msgid "'distance' and 'object' have incompatible lengths"
+msgstr "'distance' y 'object' tienen longitudes incompatibles"
+
+msgid "'nlme.nlsList' will redefine 'fixed', 'data', and 'start'"
+msgstr "'nlme.nlsList' redefinirá 'fixed', 'data' y 'start'"
+
+msgid "can only fit \"nlsList\" objects with single grouping variable"
+msgstr ""
+"sólo puede ajustar objetos \"nlsList\" con una única variable de agrupación"
+
+msgid "initial value for 'reStruct' overwritten in 'nlme.nlsList'"
+msgstr "valor inicial para 'reStruct' sobrescrito en 'nlme.nlsList'"
+
+msgid "'model' must be a formula"
+msgstr "'model' debe ser una fórmula"
+
+msgid "'data' must be given explicitly to use 'nlsList'"
+msgstr "'data' debe darse explícitamente para usar 'nlsList'"
+
+msgid "'fixed' must be a formula or list of formulae"
+msgstr "'fixed' debe ser una fórmula o una lista de fórmulas"
+
+msgid "formulae in 'fixed' must be of the form \"parameter ~ expr\""
+msgstr "las fórmulas en 'fixed' deben tener la forma \"parámetro ~ expr\""
+
+msgid "'random' must be a formula or list of formulae"
+msgstr "'random' debe ser una fórmula o una lista de fórmulas"
+
+msgid "formulae in 'random' must be of the form \"parameter ~ expr\""
+msgstr "las fórmulas en 'random' deben tener la forma \"parámetro ~ expr\""
+
+msgid "incompatible formulas for groups in \"random\" and \"correlation\""
+msgstr "fórmulas incompatibles para grupos en \"random\" y \"correlation\""
+
+msgid ""
+"cannot use smaller level of grouping for \"correlation\" than for "
+"\"random\". Replacing the former with the latter."
+msgstr ""
+"no se puede utilizar un nivel de agrupación más pequeño para \"correlation\" "
+"que para \"random\". Sustituyendo el primero por el segundo."
+
+msgid "'start' must have a component called 'fixed'"
+msgstr "'start' debe tener un componente llamado 'fixed'"
+
+msgid "starting values for the 'fixed' component are not the correct length"
+msgstr ""
+"los valores iniciales para el componente 'fixed' no tienen la longitud "
+"correcta"
+
+msgid "starting values for random effects should be a list, or a matrix"
+msgstr ""
+"los valores iniciales para efectos aleatorios deben ser una lista o una "
+"matriz"
+
+msgid ""
+"list with starting values for random effects must have names or be of length "
+"%d"
+msgstr ""
+"la lista con valores iniciales para efectos aleatorios debe tener nombres o "
+"tener una longitud %d"
+
+msgid "starting values for the random components should be a list of matrices"
+msgstr ""
+"los valores iniciales para los componentes aleatorios deben ser una lista de "
+"matrices"
+
+msgid ""
+"number of rows in starting values for random component at level %s should be "
+"%d"
+msgstr ""
+"el número de filas en los valores iniciales para el componente aleatorio en "
+"el nivel %s debe ser %d"
+
+msgid ""
+"number of columns in starting values for random component at level %s should "
+"be %d"
+msgstr ""
+"el número de columnas en los valores iniciales para el componente aleatorio "
+"en el nivel %s debe ser %d"
+
+msgid "starting values for random effects must include group levels"
+msgstr ""
+"los valores iniciales para los efectos aleatorios deben incluir niveles de "
+"grupo"
+
+msgid ""
+"groups levels mismatch in 'random' and starting values for 'random' at level "
+"%s"
+msgstr ""
+"los niveles de los grupos no coinciden en 'random' y los valores iniciales "
+"para 'random' en el nivel %s"
+
+msgid ""
+"names mismatch in 'random' and starting values  for 'random' at level %s"
+msgstr ""
+"los nombres no coinciden en 'random' y en los valores iniciales para "
+"'random' en el nivel %s"
+
+msgid "Iteration %d, LME step: nlminb() did not converge (code = %d)."
+msgstr "Iteración %d, paso LME: nlminb() no convergió (código = %d)."
+
+msgid "Do increase 'msMaxIter'!"
+msgstr "¡Aumente 'msMaxIter'!"
+
+msgid "PORT message:"
+msgstr "Mensaje de PORT:"
+
+msgid "Iteration %d, LME step: nlm() did not converge (code = %d)."
+msgstr "Iteración %d, paso LME: nlm() no convergió (código = %d)."
+
+msgid "step halving factor reduced below minimum in PNLS step"
+msgstr ""
+"se redujo el factor de reducción de paso por mitades por debajo del mínimo "
+"en el paso PNLS"
+
+msgid "maximum number of iterations (maxIter = %d) reached without convergence"
+msgstr "número máximo de iteraciones (maxIter = %d) alcanzado sin convergencia"
+
+msgid "second argument must be a groupedData object"
+msgstr "el segundo argumento debe ser un objeto de datos agrupados"
+
+msgid "cannot use an anonymous function for the model"
+msgstr "no se puede utilizar una función anónima para el modelo"
+
+msgid ""
+"'data' must be a \"groupedData\" object if 'formula' does not include groups"
+msgstr ""
+"'data' debe ser un objeto \"groupedData\" si la 'formula' no incluye grupos"
+
+msgid ""
+"old-style self-starting model functions\n"
+"are no longer supported.\n"
+"New selfStart functions are available.\n"
+"Use\n"
+"  SSfpl instead of fpl,\n"
+"  SSfol instead of first.order.log,\n"
+"  SSbiexp instead of biexp,\n"
+"  SSlogis instead of logistic.\n"
+"If writing your own selfStart model, see\n"
+"  \"help(selfStart)\"\n"
+"for the new form of the \"initial\" attribute."
+msgstr ""
+"Las funciones de modelo de inicio automático de estilo antiguo\n"
+"ya no son compatibles.\n"
+"Hay nuevas funciones de inicio automático disponibles.\n"
+"Use\n"
+"SSfpl en lugar de of fpl,\n"
+"SSfol en lugar de first.order.log,\n"
+"SSbiexp en lugar de biexp, \n"
+"SSlogis en lugar de logistic.\n"
+"Si escribe su propio modelo selfStart, consulte\n"
+"\"help(selfStart)\"\n"
+"para conocer la nueva forma del atributo \"initial\"."
+
+msgid "missing call attribute in \"nlsList\" object"
+msgstr "falta atributo de llamada en el objeto \"nlsList\""
+
+msgid "cannot access the matrix of uninitialized objects"
+msgstr "no se puede acceder a la matriz de objetos no inicializados"
+
+msgid "ignoring argument 'form'"
+msgstr "ignorando el argumento 'form'"
+
+msgid "ignoring argument 'nam'"
+msgstr "ignorando el argumento 'nam'"
+
+msgid "'value' must be a square matrix"
+msgstr "'value' debe ser una matriz cuadrada"
+
+msgid "dimnames of 'value' must match or be NULL"
+msgstr "los nombres de 'value' deben coincidir o ser NULL"
+
+msgid "names of 'value' are not consistent with 'nam' argument"
+msgstr "los nombres de 'value' no son consistentes con el argumento 'nam'"
+
+msgid "%s is not a valid object for \"pdMat\""
+msgstr "%s no es un objeto válido para \"pdMat\""
+
+msgid "all elements of 'form' list must be two-sided formulas"
+msgstr "todos los elementos de la lista 'form' deben ser fórmulas de dos lados"
+
+msgid "'form' can only be a formula or a list of formulae"
+msgstr "'form' solo puede ser una fórmula o una lista de fórmulas"
+
+msgid "'form' not consistent with 'nam'"
+msgstr "'form' no es consistente con 'nam'"
+
+msgid "length of 'nam' not consistent with dimensions of initial value"
+msgstr ""
+"la longitud de 'nam' no es consistente con las dimensiones del valor inicial"
+
+msgid "no default method for extracting the square root of a \"pdMat\" object"
+msgstr ""
+"no hay método predeterminado para extraer la raíz cuadrada de un objeto "
+"\"pdMat\""
+
+msgid "do not know how to obtain constrained coefficients"
+msgstr "no se sabe cómo obtener coeficientes restringidos"
+
+msgid ""
+"cannot access the number of columns of uninitialized objects without names"
+msgstr ""
+"no se puede acceder al número de columnas de objetos no inicializados y sin "
+"nombres"
+
+msgid "cannot extract the log of the determinant from an uninitialized object"
+msgstr ""
+"no se puede extraer el registro del determinante de un objeto no inicializado"
+
+msgid "cannot change dimensions on an initialized \"pdMat\" object"
+msgstr ""
+"no se pueden cambiar las dimensiones en un objeto \"pdMat\" inicializado"
+
+msgid "Length of names should be %d"
+msgstr "la longitud de los nombres debe ser %d"
+
+msgid ""
+"names being assigned do not correspond to a permutation of previous names"
+msgstr ""
+"los nombres asignados no corresponden a una permutación de nombres anteriores"
+
+msgid "x-y data to splom got botched somehow"
+msgstr "los datos x-y para splom se estropearon de alguna manera"
+
+msgid "cannot get the inverse of an uninitialized object"
+msgstr "no se puede obtener el inverso de un objeto no inicializado"
+
+msgid "an object of length %d does not match the required parameter size"
+msgstr ""
+"un objeto de longitud %d no coincide con el tamaño de parámetro requerido"
+
+msgid "cannot extract matrix from an uninitialized object"
+msgstr "no se puede extraer la matriz de un objeto no inicializado"
+
+msgid "cannot extract the inverse from an uninitialized object"
+msgstr "no se puede extraer el inverso de un objeto no inicializado"
+
+msgid "an object of length %d does not match a Cholesky factor"
+msgstr "un objeto de longitud %d no coincide con un factor de Cholesky"
+
+msgid "cannot extract the matrix from an uninitialized object"
+msgstr "no se puede extraer la matriz de un objeto no inicializado"
+
+msgid "cannot extract the matrix from an uninitialized \"pdIdent\" object"
+msgstr "no se puede extraer la matriz de un objeto \"pdIdent\" no inicializado"
+
+msgid "cannot extract the matrix with uninitialized dimensions"
+msgstr "no se puede extraer la matriz con dimensiones no inicializadas"
+
+msgid ""
+"must give names when initializing \"pdIdent\" from parameter without a "
+"formula"
+msgstr ""
+"debe dar nombres al inicializar \"pdIdent\" desde el parámetro sin una "
+"fórmula"
+
+msgid "cannot extract the dimensions"
+msgstr "no se pueden extraer las dimensiones"
+
+msgid "cannot extract the matrix from an uninitialized \"pdCompSymm\" object"
+msgstr ""
+"no se puede extraer la matriz de un objeto \"pdCompSymm\" no inicializado"
+
+msgid "initializing \"pdCompSymm\" object is not positive definite"
+msgstr "inicializando el objeto \"pdCompSymm\" no es positivo definido"
+
+msgid ""
+"must give names when initializing \"pdCompSymm\" from parameter without a "
+"formula"
+msgstr ""
+"se deben dar nombres al inicializar \"pdCompSymm\" desde el parámetro sin "
+"una fórmula"
+
+msgid "cannot obtain constrained coefficients with uninitialized dimensions"
+msgstr ""
+"no se pueden obtener coeficientes restringidos con dimensiones no "
+"inicializadas"
+
+msgid "cannot access the matrix of object without names"
+msgstr "no se puede acceder a la matriz del objeto sin nombres"
+
+msgid "'form' must be a list"
+msgstr "'form' debe ser una lista"
+
+msgid "'nam' must be a list"
+msgstr "'nam' debe ser una lista"
+
+msgid "'form' and 'nam' have incompatible lengths"
+msgstr "'form' y 'nam' tienen longitudes incompatibles"
+
+msgid "'pdClass' must be a character vector"
+msgstr "'pdClass' debe ser un vector de caracteres"
+
+msgid "'form' and 'pdClass' have incompatible lengths"
+msgstr "'form' y 'pdClass' tienen longitudes incompatibles"
+
+msgid "'nam' and 'pdClass' have incompatible lengths"
+msgstr "'nam' y 'pdClass' tienen longitudes incompatibles"
+
+msgid "LNone of the arguments specify more than one block"
+msgstr "LNono de los argumentos especifica más de un bloque"
+
+msgid "'object' must be a list when not missing, not a matrix, and not numeric"
+msgstr ""
+"'object' debe ser una lista cuando no falta, no una matriz, y no numérica"
+
+msgid "arguments imply different number of blocks"
+msgstr "los argumentos implican un número diferente de bloques"
+
+msgid "all elements in the argument must generate \"pdMat\" objects"
+msgstr "todos los elementos del argumento deben generar objetos \"pdMat\""
+
+msgid "cannot have duplicated column names in a \"pdMat\" object"
+msgstr ""
+"no se pueden tener nombres de columnas duplicados en un objeto \"pdMat\""
+
+msgid "must have formula when no names are given"
+msgstr "se debe tener fórmula cuando no se dan nombres"
+
+msgid "must give names when initializing from matrix or parameter"
+msgstr "se debe dar nombres al inicializar desde matriz o parámetro"
+
+msgid "all elements must have names when any has names"
+msgstr "todos los elementos deben tener nombres cuando alguno tiene nombres"
+
+msgid "all elements must have a non-zero size"
+msgstr "todos los elementos deben tener un tamaño distinto de cero"
+
+msgid "cannot change the parameter when length of parameters is undefined"
+msgstr ""
+"no se puede cambiar el parámetro cuando la longitud de los parámetros no "
+"está definida"
+
+msgid "cannot change parameter length of initialized \"pdMat\" object"
+msgstr ""
+"no se puede cambiar la longitud del parámetro del objeto \"pdMat\" "
+"inicializado"
+
+msgid "all elements must have formulas when any has a formula"
+msgstr ""
+"todos los elementos deben tener fórmulas cuando alguno tiene una fórmula"
+
+msgid ""
+"all elements of formula must be list of two-sided formulae or two-sided "
+"formulae"
+msgstr ""
+"todos los elementos de la fórmula deben ser una lista de fórmulas de dos "
+"lados o fórmulas de dos lados"
+
+msgid "cannot change the number of columns on an initialized object"
+msgstr "no se puede cambiar el número de columnas de un objeto inicializado"
+
+msgid "names of object and value must match"
+msgstr "los nombres del objeto y el valor deben coincidir"
+
+msgid "\"pdMat\" element must have a formula"
+msgstr "el elemento \"pdMat\" debe tener una fórmula"
+
+msgid "'object' must be a list or a formula"
+msgstr "'object' debe ser una lista o una fórmula"
+
+msgid "\"pdMat\" elements must have a formula"
+msgstr "los elementos \"pdMat\" deben tener una fórmula"
+
+msgid "elements in 'object' must be formulas or \"pdMat\" objects"
+msgstr "los elementos en 'object' deben ser fórmulas u objetos \"pdMat\""
+
+msgid "cannot change parameter length of initialized objects"
+msgstr ""
+"no se puede cambiar la longitud del parámetro de los objetos inicializados"
+
+msgid "cannot extract groups formula without a formula"
+msgstr "no se puede extraer la fórmula de grupos sin una fórmula"
+
+msgid "all elements of a \"reStruct\" object must have a non-zero size"
+msgstr ""
+"todos los elementos de un objeto \"reStruct\" deben tener un tamaño distinto "
+"de cero"
+
+msgid "cannot change the length of 'object'"
+msgstr "no se puede cambiar la longitud de 'object'"
+
+msgid "cannot extract model matrix without formula"
+msgstr "no se puede extraer la matriz del modelo sin fórmula"
+
+msgid "incompatible lengths for object names"
+msgstr "longitudes incompatibles para nombres de objetos"
+
+msgid ""
+"'data' must inherit from \"groupedData\" class if 'random' does not define "
+"groups"
+msgstr ""
+"'data' debe heredar de la clase \"groupedData\" si 'random' no define grupos"
+
+msgid "models with \"corStruct\" and/or \"varFunc\" objects not allowed"
+msgstr "modelos con objetos \"corStruct\" y/o \"varFunc\" no permitidos"
+
+msgid "no degrees of freedom specified"
+msgstr "no se especificaron grados de libertad"
+
+msgid "plot method only implemented for comparing models"
+msgstr "método de trazado solo implementado para comparar modelos"
+
+msgid "degrees of freedom and weights must have the same length"
+msgstr "los grados de libertad y los pesos deben tener la misma longitud"
+
+msgid "negative degrees of freedom not allowed"
+msgstr "no se permiten grados de libertad negativos"
+
+msgid "more than one degree of freedom is needed when one them is zero."
+msgstr "se necesita más de un grado de libertad cuando uno de ellos es cero."
+
+msgid ""
+"can only construct \"varFunc\" object from another \"varFunc\" object, a "
+"formula, or a character string"
+msgstr ""
+"solo puede construir un objeto \"varFunc\" a partir de otro objeto "
+"\"varFunc\", una fórmula o una cadena de caracteres"
+
+msgid "cannot extract parameters of uninitialized object"
+msgstr "no se pueden extraer parámetros de un objeto no inicializado"
+
+msgid "do not know how to get coefficients for %s object"
+msgstr "no se sabe cómo obtener coeficientes para el objeto %s"
+
+msgid "cannot change the length of covariate in \"varFunc\" object"
+msgstr ""
+"no se puede cambiar la longitud de la covariable en el objeto \"varFunc\""
+
+msgid "'value' must be a one sided formula"
+msgstr "'value' debe ser una fórmula unilateral"
+
+msgid "'form' must have a covariate"
+msgstr "'form' debe tener una covariable"
+
+msgid "ignoring 'group' in \"varFixed\" formula"
+msgstr "ignorando 'group' en la fórmula \"varFixed\""
+
+msgid "all variables used in 'formula' must be in 'data'"
+msgstr "todas las variables utilizadas en 'formula' deben estar en 'data'"
+
+msgid "ignoring initial values (no grouping factor)"
+msgstr "ignorando los valores iniciales (no hay factor de agrupamiento)"
+
+msgid "initial values must have group names in 'varIdent'"
+msgstr "los valores iniciales deben tener nombres de grupo en 'varIdent'"
+
+msgid "initial values for 'varIdent' must be > 0"
+msgstr "los valores iniciales para 'varIdent' deben ser > 0"
+
+msgid "fixed parameters must have names in 'varIdent'"
+msgstr "los parámetros fijos deben tener nombres en 'varIdent'"
+
+msgid ""
+"cannot change the length of the \"varIdent\" parameter after initialization"
+msgstr ""
+"no se puede cambiar la longitud del parámetro \"varIdent\" después de la "
+"inicialización"
+
+msgid "fixed parameter names in 'varIdent' must be a subset of group names"
+msgstr ""
+"los nombres de parámetros fijos en 'varIdent' deben ser un subconjunto de "
+"nombres de grupos"
+
+msgid "cannot fix variances in all groups"
+msgstr "no se pueden corregir las variaciones en todos los grupos"
+
+msgid "initial value for \"varIdent\" should be of length %d"
+msgstr "el valor inicial para \"varIdent\" debe tener una longitud %d"
+
+msgid ""
+"names of starting value for \"varIdent\" object must contain all but one of "
+"the stratum levels"
+msgstr ""
+"los nombres del valor inicial para el objeto \"varIdent\" deben contener "
+"todos menos uno de los niveles de estrato"
+
+msgid "nonexistent group names for initial values in 'varIdent'"
+msgstr "nombres de grupos inexistentes para valores iniciales en 'varIdent'"
+
+msgid "initial values must have group names in 'varPower'"
+msgstr "los valores iniciales deben tener nombres de grupo en 'varPower'"
+
+msgid "fixed parameters must have group names in 'varPower'"
+msgstr "los parámetros fijos deben tener nombres de grupo en 'varPower'"
+
+msgid ""
+"cannot change the length of the \"varStruct\" parameter after initialization"
+msgstr ""
+"no se puede cambiar la longitud del parámetro \"varStruct\" después de la "
+"inicialización"
+
+msgid ""
+"cannot change coefficients before initialization or when all parameters are "
+"fixed"
+msgstr ""
+"no se pueden cambiar los coeficientes antes de la inicialización o cuando "
+"todos los parámetros están fijos"
+
+msgid "fixed parameters must have group names"
+msgstr "los parámetros fijos deben tener nombres de grupo"
+
+msgid "mismatch between group names and fixed values names"
+msgstr ""
+"falta de coincidencia entre nombres de grupos y nombres de valores fijos"
+
+msgid "initial value for \"varPower\" should be of length %d"
+msgstr "el valor inicial para \"varPower\" debe tener una longitud %d"
+
+msgid "nonexistent group names for initial values in \"varPower\""
+msgstr "nombres de grupos inexistentes para valores iniciales en \"varPower\""
+
+msgid "initial value for \"varPower\" should be of length 1"
+msgstr "el valor inicial de \"varPower\" debe tener una longitud de 1"
+
+msgid "initial values must have group names in 'varExp'"
+msgstr "los valores iniciales deben tener nombres de grupo en 'varExp'"
+
+msgid "fixed parameters must have group names in 'varExp'"
+msgstr "los parámetros fijos deben tener nombres de grupo en 'varExp'"
+
+msgid ""
+"cannot change the length of the \"varExp\" parameter after initialization"
+msgstr ""
+"no se puede cambiar la longitud del parámetro \"varExp\" después de la "
+"inicialización"
+
+msgid "initial value for \"varExp\" should be of length %d"
+msgstr "el valor inicial para \"varExp\" debe tener una longitud %d"
+
+msgid "nonexistent group names for initial values in \"varExp\""
+msgstr "nombres de grupos inexistentes para valores iniciales en \"varExp\""
+
+msgid "initial value for \"varExp\" should be of length 1"
+msgstr "el valor inicial de \"varExp\" debe tener una longitud de 1"
+
+msgid "%s can have at most two components"
+msgstr "%s puede tener como máximo dos componentes"
+
+msgid "%s can only have names \"const\" and \"power\""
+msgstr "%s solo puede tener nombres \"const\" y \"power\""
+
+msgid "%s can only be a list or numeric"
+msgstr "%s solo puede ser una lista o un número"
+
+msgid "%s must have group names in 'varConstPower'"
+msgstr "%s debe tener nombres de grupo en 'varConstPower'"
+
+msgid "constant in \"varConstProp\" structure must be > 0"
+msgstr "constante en la estructura \"varConstProp\" debe ser > 0"
+
+msgid "initial value should be of length %d"
+msgstr "el valor inicial debe tener una longitud %d"
+
+msgid "nonexistent group names for initial values"
+msgstr "nombres de grupos inexistentes para los valores iniciales"
+
+msgid "%s can only have names \"const\" and \"prop\""
+msgstr "%s solo puede tener nombres \"const\" y \"prop\""
+
+msgid "%s must have group names in 'varConstProp'"
+msgstr "%s debe tener nombres de grupo en 'varConstProp'"
+
+msgid "all arguments to 'varComb' must be of class \"varFunc\"."
+msgstr "todos los argumentos para 'varComb' deben ser de clase \"varFunc\"."
+
+msgid "cannot change parameter length of initialized \"varComb\" object"
+msgstr ""
+"no se puede cambiar la longitud del parámetro del objeto \"varComb\" "
+"inicializado"
+
+msgid "deviance undefined for REML fit"
+msgstr "desviación indefinida para ajuste REML"
+
+msgid "AIC undefined for REML fit"
+msgstr "El AIC no está definido para un ajuste REML"
+
+msgid ""
+"not (yet) implemented.  Contributions are welcome; use intervals() instead "
+"(for now)"
+msgstr ""
+"(aún) no implementado. Las contribuciones son bienvenidas; use intervals() "
+"en su lugar (por ahora)"
+
+msgid "term %s not matched"
+msgid_plural "terms %s not matched"
+msgstr[0] "término %s no coincide"
+msgstr[1] "términos %s no coinciden"
+
+msgid "'L' must have at most %d column"
+msgid_plural "'L' must have at most %d columns"
+msgstr[0] "L' debe tener como máximo %d columna"
+msgstr[1] "'L' debe tener como máximo %d columnas"
+
+msgid "effect %s not matched"
+msgid_plural "effects %s not matched"
+msgstr[0] "efecto %s no coincide"
+msgstr[1] "efectos %s no coinciden"
+
+msgid "supplied %d starting value, need %d"
+msgid_plural "supplied %d starting values, need %d"
+msgstr[0] "se proporcionó %d valor inicial, se necesita(n) %d"
+msgstr[1] "se proporcionaron %d valores iniciales, se necesita(n) %d"
+
+msgid "%s not found in data"
+msgid_plural "%s not found in data"
+msgstr[0] "%s no encontrado en los datos"
+msgstr[1] "%s no encontrados en los datos"
+
+msgid "nonexistent level %s"
+msgid_plural "nonexistent levels %s"
+msgstr[0] "nivel inexistente %s"
+msgstr[1] "niveles inexistentes %s"
+
+msgid "%s not available for plotting"
+msgid_plural "%s not available for plotting"
+msgstr[0] "%s no disponible para graficar"
+msgstr[1] "%s no disponible para graficar"
+
+msgid "%s not matched"
+msgid_plural "%s not matched"
+msgstr[0] "%s no coincide"
+msgstr[1] "%s no coinciden"
+
+msgid "group name not matched in starting values for random effects: %s"
+msgid_plural ""
+"group names not matched in starting values for random effects: %s"
+msgstr[0] ""
+"el nombre del grupo no coincide con los valores iniciales para efectos "
+"aleatorios: %s"
+msgstr[1] ""
+"los nombres de grupo no coinciden con los valores iniciales para efectos "
+"aleatorios: %s"

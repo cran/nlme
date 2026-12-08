@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: nlme 3.1-165\n"
+"Project-Id-Version: nlme 3.1-173\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-06 12:49+0200\n"
+"POT-Creation-Date: 2026-12-07 19:50+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,15 +17,15 @@ msgstr ""
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: corStruct.c:424
+#: corStruct.c:427
 msgid "All parameters must be less than 1 in absolute value"
 msgstr ""
 
-#: corStruct.c:535
+#: corStruct.c:538
 msgid "Coefficient matrix not invertible"
 msgstr ""
 
-#: corStruct.c:872 corStruct.c:927 corStruct.c:987 corStruct.c:1029
+#: corStruct.c:880 corStruct.c:935 corStruct.c:995 corStruct.c:1037
 msgid "Unknown spatial correlation class"
 msgstr ""
 
@@ -44,30 +44,30 @@ msgid ""
 "Too many parameters for finite-difference Hessian; npar = %d, nTot = %g."
 msgstr ""
 
-#: nlmefit.c:575 nlmefit.c:756
+#: nlmefit.c:584 nlmefit.c:765
 msgid "Overfitted model!"
 msgstr ""
 
-#: nlmefit.c:601
+#: nlmefit.c:610
 msgid "analytic gradient is not available with matrix logarithm"
 msgstr ""
 
-#: nlmefit.c:624
+#: nlmefit.c:633
 msgid "analytic gradient is not available with compound symmetry"
 msgstr ""
 
-#: nlmefit.c:917
+#: nlmefit.c:926
 #, c-format
 msgid "Unable to form eigenvalue-eigenvector decomposition [RS(.) ierr = %d]"
 msgstr ""
 
-#: nlmefit.c:949
+#: nlmefit.c:958
 #, c-format
 msgid ""
 "Unable to form Cholesky decomposition: the leading minor of order %d is not "
 "pos.def."
 msgstr ""
 
-#: nlmefit.c:981
+#: nlmefit.c:990
 msgid "Haven't written the compound symmetry case for this yet"
 msgstr ""

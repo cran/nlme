@@ -1,0 +1,71 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the nlme package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: nlme 3.1-165\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 19:50+0100\n"
+"PO-Revision-Date: 2024-11-21 00:31+0000\n"
+"Last-Translator: Paola Corrales <paobcorrales@gmail.com>\n"
+"Language-Team: none\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.16.4\n"
+
+#: corStruct.c:427
+msgid "All parameters must be less than 1 in absolute value"
+msgstr "Todos los parámetros deben ser menores que 1 en valor absoluto"
+
+#: corStruct.c:538
+msgid "Coefficient matrix not invertible"
+msgstr "Matriz de coeficientes no invertible"
+
+#: corStruct.c:880 corStruct.c:935 corStruct.c:995 corStruct.c:1037
+msgid "Unknown spatial correlation class"
+msgstr "Clase de correlación espacial desconocida"
+
+#: nlme.c:468
+msgid "First observation on an individual must have a dose"
+msgstr "La primera observación de un individuo debe tener una dosis (dose)"
+
+#: nlmefit.c:426
+#, c-format
+msgid "Singularity in backsolve at level %ld, block %ld"
+msgstr "Singularidad en backsolve en el nivel %ld, bloque %ld"
+
+#: nlmefit.c:464
+#, c-format
+msgid "Too many parameters for finite-difference Hessian; npar = %d, nTot = %g."
+msgstr "Demasiados parámetros para el Hessiano por diferencias finitas; npar = %d, nTot = %g."
+
+#: nlmefit.c:584 nlmefit.c:765
+msgid "Overfitted model!"
+msgstr "¡Modelo sobreajustado!"
+
+#: nlmefit.c:610
+msgid "analytic gradient is not available with matrix logarithm"
+msgstr "el gradiente analítico no está disponible con logaritmo matricial"
+
+#: nlmefit.c:633
+msgid "analytic gradient is not available with compound symmetry"
+msgstr "el gradiente analítico no está disponible con simetría compuesta"
+
+#: nlmefit.c:926
+#, c-format
+msgid "Unable to form eigenvalue-eigenvector decomposition [RS(.) ierr = %d]"
+msgstr "No se puede formar la descomposición del autovalor-autovector [RS(.) ierr = %d]"
+
+#: nlmefit.c:958
+#, c-format
+msgid "Unable to form Cholesky decomposition: the leading minor of order %d is not pos.def."
+msgstr "No se puede formar la descomposición de Cholesky: el menor principal de orden %d no es definido positivo."
+
+#: nlmefit.c:990
+msgid "Haven't written the compound symmetry case for this yet"
+msgstr "Aún no hemos escrito el caso de simetría compuesta para esto"

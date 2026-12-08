@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: nlme 3.1-115\n"
 "Report-Msgid-Bugs-To: bugs@r-project.org\n"
 "POT-Creation-Date: 2026-03-27 15:40\n"
-"PO-Revision-Date: 2014-03-25 17:00+0100\n"
+"PO-Revision-Date: 2026-10-21 18:52+0000\n"
 "Last-Translator: Łukasz Daniel <lukasz.daniel@gmail.com>\n"
 "Language-Team: Łukasz Daniel <lukasz.daniel@gmail.com>\n"
 "Language: pl_PL\n"
@@ -17,9 +17,7 @@ msgstr ""
 "X-Poedit-Bookmarks: -1,-1,-1,72,-1,-1,-1,-1,-1,-1\n"
 
 msgid "not implemented for \"nlme\" objects"
-msgstr ""
-"funkcja 'getVarCov.lme()'  nie jest zaimplementowana dla obiektów klasy "
-"\"nlme\""
+msgstr "niezaimplementowane dla obiektów klasy \"nlme\""
 
 # nlme/R/VarCov.R: 28
 # stop("'getVarCov.lme()' is not implemented for multiple levels of nesting")
@@ -35,15 +33,12 @@ msgstr ""
 msgid "individual %s was not used in the fit"
 msgstr "jednostka %s nie została użyta w dopasowaniu"
 
-#, fuzzy
 msgid "not implemented for uncorrelated errors"
-msgstr ""
-"funkcja 'getVarCov.lme()'  nie jest zaimplementowana dla obiektów klasy "
-"\"nlme\""
+msgstr "nie zaimplementowano dla przypadku nieskorelowanych błędów"
 
-#, fuzzy
 msgid "not implemented for correlation structures without a grouping factor"
-msgstr "Niezainicjalizowana struktura korelacji klasy %s"
+msgstr ""
+"nie zaimplementowano dla struktur korelacji bez współczynnika grupowania"
 
 # nlme/R/corStruct.R: 60
 # stop(gettextf("do not know how to calculate correlation matrix of %s object", dQuote(class(object)[1])), domain = "R-nlme")
@@ -53,7 +48,7 @@ msgstr "nie wiadomo jak policzyć macierz korelacji obiektu %s"
 # nlme/R/corStruct.R: 107
 # stop("\"corStruct\" object must have a \"fixed\" attribute")
 msgid "\"corStruct\" object must have a \"fixed\" attribute"
-msgstr "obiekt \"corStruct\" musi posiadać atrybut \"fixed\"."
+msgstr "obiekt klasy \"corStruct\" musi posiadać atrybut \"fixed\""
 
 # nlme/R/corStruct.R: 115
 # stop(gettextf("do not know how to obtain parameters of %s object", dQuote(class(object)[1])), domain = "R-nlme")
@@ -67,6 +62,8 @@ msgid ""
 "'sumLenSq := sum(table(groups)^2)' = %g is too large.\n"
 " Too large or no groups in your correlation structure?"
 msgstr ""
+"wartość 'sumLenSq := sum(table(groups)^2)' = %g jest za duża.\n"
+" Zbyt duże grupy lub ich brak w strukturze korelacji?"
 
 # nlme/R/corStruct.R: 160
 # warning("cannot change 'form' argument")
@@ -144,13 +141,15 @@ msgid ""
 "correlation structure"
 msgstr ""
 "początkowe wartości dla \"corNatural\" nie definiują dodatnio określonej "
-"strukture korelacji"
+"struktury korelacji"
 
 msgid "parameter in AR(1) structure must be between -1 and 1"
 msgstr "parametr w strukturze AR(1) musi być pomiędzy -1 a 1"
 
 msgid "'sumLenSq' = %g is too large (larger than maximal integer)"
 msgstr ""
+"wartość 'sumLenSq' = %g jest za duża (większe niż maksymalna liczba "
+"całkowita)"
 
 msgid "cannot change the length of the parameter of a \"corAR1\" object"
 msgstr "nie można zmienić długości parametru obiektu klasy \"corCAR1\""
@@ -183,9 +182,8 @@ msgstr "rząd średniej ruchomej musi być nieujemną liczbą całkowitą"
 
 # nlme/R/varFunc.R: 270
 # stop("initial values for 'varIdent' must be > 0")
-#, fuzzy
 msgid "at least one of 'p' and 'q' must be > 0"
-msgstr "początkowe wartości dla 'varIdent' muszą być > 0"
+msgstr "co najmniej jeden z 'p' oraz 'q' musi być > 0"
 
 # nlme/R/corStruct.R: 1186
 # stop("initial value for parameter of wrong length")
@@ -204,21 +202,21 @@ msgstr "parametry w strukturze ARMA muszą być pomiędzy -1 a 1"
 # nlme/R/corStruct.R: 1364
 # stop("'object' argument has not been initialized with 'Initialize()' function")
 msgid "'object' has not been Initialize()d"
-msgstr "argument 'object' nie został zainicjalizowany metodą 'Initialize()'"
+msgstr "argument 'object' nie został zainicjowany metodą 'Initialize()'"
 
 msgid "cannot change the length of the parameter of a \"corARMA\" object"
 msgstr "nie można zmienić długości parametru obiektu klasy \"corARMA\""
 
-#, fuzzy
 msgid ""
 "covariate must have unique integer values within groups for \"corARMA\" "
 "objects"
 msgstr ""
-"zmienna wyjaśniająca musi mieć unikalne wartości w obrębie grup dla obiektów "
-"klasy \"corARMA\""
+"zmienna wyjaśniająca musi mieć unikalne wartości całkowite w obrębie grup "
+"dla obiektów klasy \"corARMA\""
 
 msgid "\"corARMA\" order (%g, %g) exceeds maximum lag in data (%g)"
 msgstr ""
+"Kolejność \"corARMA\" (%g, %g) przekracza maksymalne opóźnienie w danych (%g)"
 
 msgid "parameter in \"corCompSymm\" structure must be < 1 in absolute value"
 msgstr "parametr w strukturze \"corCompSymm\" musi być pomiędzy -1 a 1"
@@ -314,7 +312,7 @@ msgstr ""
 "niezależna\""
 
 msgid "offset() terms are not supported"
-msgstr ""
+msgstr "człony 'offset()' nie są obsługiwane"
 
 # nlme/R/gls.R: 93
 # stop("no coefficients to fit")
@@ -409,6 +407,7 @@ msgstr "'nint' jest niespójne z 'breaks'"
 
 msgid "Within-group std. dev. must be a positive numeric value"
 msgstr ""
+"Odchylenie standardowe w obrębie grupy musi być dodatnią wartością liczbową"
 
 msgid "'object' must be a formula"
 msgstr "argument 'model' nie jest obiektem klasy \"formula\""
@@ -493,12 +492,12 @@ msgstr ""
 "dwustronną formułą"
 
 msgid "single group not supported -- use groupedData()"
-msgstr ""
+msgstr "pojedyncza grupa nie jest obsługiwana -- użyj groupedData()"
 
 # nlme/R/groupedData.R: 219
 # warning("'subset' ignored with single grouping factor")
 msgid "'subset' ignored with single grouping factor"
-msgstr "argument 'subset' został zignorowany z jednym czynnikem grupującym"
+msgstr "argument 'subset' został zignorowany z jednym czynnikiem grupującym"
 
 msgid "'subset' must be a list"
 msgstr "argument 'subset' musi być listą"
@@ -545,14 +544,14 @@ msgstr ""
 # stop("'asTable()' can only be used with balanced 'groupedData' objects")
 msgid "'asTable' can only be used with balanced 'groupedData' objects"
 msgstr ""
-"funkcja 'asTable()' może być użyta jedynie ze zbalansowanymi obiektami klasy "
+"funkcja 'asTable()' może być użyta jedynie ze zrównoważonymi obiektami klasy "
 "\"groupedData\""
 
 # nlme/R/nlsList.R: 31
 # stop("second argument must be a groupedData object")
-#, fuzzy
 msgid "'data' argument not used, but taken from groupedData object"
-msgstr "drugi argument musi być obiektem \"groupedData\""
+msgstr ""
+"argument 'data' nie jest używany, ale wzięty z obiektu klasy \"groupedData\""
 
 # nlme/R/lmList.R: 56
 # stop("multiple levels not allowed")
@@ -570,7 +569,7 @@ msgstr "wielokrotne poziomy nie są dozwolone"
 msgid "'data' must be a \"groupedData\" object if 'groups' argument is missing"
 msgstr ""
 "argument 'data' musi być obiektem klasy \"groupedData\" jeśli brakuje "
-"argumentu 'groups' "
+"argumentu 'groups'"
 
 # nlme/R/lmList.R: 113
 # stop(gettextf("'data' in %s call must evaluate to a data frame", sQuote(substitute(object))), domain = "R-nlme")
@@ -647,7 +646,7 @@ msgstr "nieistniejąca grupa w 'newdata'"
 # nlme/R/lmList.R: 870
 # stop("nonexistent group requested in 'subset'")
 msgid "nonexistent group requested in 'subset'"
-msgstr "zażądano nieistniejącej grupy w 'subset'."
+msgstr "zażądano nieistniejącej grupy w 'subset'"
 
 # nlme/R/lme.R: 2279
 # stop("only residuals and random effects allowed")
@@ -743,9 +742,8 @@ msgstr ""
 "'L' może zawierać jedynie stałe efekty z tą samą liczbą stopni swobody "
 "mianownika"
 
-#, fuzzy
 msgid "objects must inherit from classes %s, or %s"
-msgstr "argument 'object' nie jest obiektem klasy \"gls\""
+msgstr "obiekty muszą dziedziczyć z klas %s lub %s"
 
 # nlme/R/lme.R: 988
 # warning("some fitted objects deleted because response differs from the first model")
@@ -795,11 +793,12 @@ msgstr "jedynie pojedynczy poziom jest dozwolony"
 # stop(gettextf("cannot get confidence intervals on var-cov components: %s", aV), domain = "R-nlme")
 # nlme/R/lme.R: 1302
 # stop(gettextf("cannot get confidence intervals on var-cov components: %s", aV), domain = "R-nlme")
-#, fuzzy
 msgid ""
 "cannot get confidence intervals on var-cov components: %s\n"
 " Consider '%s'"
-msgstr "nie można uzyskać przedziałów ufności na komponentach var-cov: %s"
+msgstr ""
+"nie można uzyskać przedziałów ufności na komponentach var-cov: %s\n"
+" Rozważ '%s'"
 
 # nlme/R/lme.R: 1519
 # stop("covariate must have a level attribute when groups are present")
@@ -832,7 +831,7 @@ msgstr "%s nie jest poprawną nazwą efektu"
 # nlme/R/lme.R: 1742
 # stop("no effects allowed in right side of formula")
 msgid "no effects allowed in right side of formula"
-msgstr "nie są dozwolone żadne efekty po prawej stronie fomuły"
+msgstr "nie są dozwolone żadne efekty po prawej stronie formuły"
 
 # nlme/R/nlme.R: 1109
 # stop("cannot evaluate groups for desired levels on 'newdata'")
@@ -896,7 +895,7 @@ msgstr "nie można pominąć czynnika grupującego bez 'form'"
 # nlme/R/newFunc.R: 313
 # stop("no degrees of freedom for estimating standard deviation")
 msgid "no degrees of freedom for estimating std. dev."
-msgstr "brak stopni swobody na potrzeby oszacowania odchylenia standardowego"
+msgstr "brak stopni swobody na potrzeby oszacowania odchylenia standardowego."
 
 # nlme/R/newMethods.R: 52
 # stop("'data' argument passed to \"data.frame\" method for 'getGroups()' does not make sense")
@@ -950,7 +949,7 @@ msgid "only residuals allowed"
 msgstr "jedynie reszty są dozwolone"
 
 msgid "'distance' and 'object' have incompatible lengths"
-msgstr "argumenty 'distance' oraz 'object' mają niespójne długości"
+msgstr "argumenty 'distance' oraz 'object' mają niezgodne długości"
 
 # nlme/R/nlme.R: 63
 # warning("'nlme.nlsList' will redefine 'fixed', 'data', and 'start'")
@@ -984,8 +983,7 @@ msgid "'fixed' must be a formula or list of formulae"
 msgstr "argument 'fixed' musi być formułą lub listą formuł"
 
 msgid "formulae in 'fixed' must be of the form \"parameter ~ expr\""
-msgstr ""
-"formuły w argumencie 'fixed' muszą mieć formę \"parametr ~ wyrażenie\"."
+msgstr "formuły w argumencie 'fixed' muszą mieć formę \"parametr ~ wyrażenie\""
 
 msgid "'random' must be a formula or list of formulae"
 msgstr "argument 'random' musi być formułą lub listą formuł"
@@ -1087,16 +1085,16 @@ msgstr ""
 "na poziomie %s"
 
 msgid "Iteration %d, LME step: nlminb() did not converge (code = %d)."
-msgstr ""
+msgstr "Iteracja %d, krok LME: nlminb() nie zbiegło się (kod = %d)."
 
 msgid "Do increase 'msMaxIter'!"
-msgstr ""
+msgstr "Zwiększ wartość 'msMaxIter'!"
 
 msgid "PORT message:"
-msgstr ""
+msgstr "Komunikat PORT:"
 
 msgid "Iteration %d, LME step: nlm() did not converge (code = %d)."
-msgstr ""
+msgstr "Iteracja %d, krok LME: nlm() nie zbiegło się (kod = %d)."
 
 msgid "step halving factor reduced below minimum in PNLS step"
 msgstr ""
@@ -1142,16 +1140,17 @@ msgid ""
 "  \"help(selfStart)\"\n"
 "for the new form of the \"initial\" attribute."
 msgstr ""
-"samoinicjujące się funkcje modelu starego stylu nie są już dłużej wspierane\n"
-"Brak dostępnych funkcji 'selfStart'.\n"
+"Funkcje modelu samostartującego starego stylu\n"
+"nie są już obsługiwane.\n"
+"Dostępne są nowe funkcje autostartu.\n"
 "Użyj\n"
-"  'SSfpl' zamiast 'fpl',\n"
-"  'SSfol' zamiast 'first.order.log',\n"
-"  'SSbiexp' zamiast 'biexp',\n"
-"  'SSlogis' zamiast 'logistic'.\n"
-"Jeśli piszesz swój własny model 'selfStart', zobacz\n"
-"  'help(selfStart)'\n"
-"aby uzyskać informację o nowej formie atrybutu 'initial'."
+"  SSfpl zamiast fpl,\n"
+"  SSfol zamiast first.order.log,\n"
+"  SSbiexp zamiast biexp,\n"
+"  SSlogis zamiast logistyki.\n"
+"Jeśli tworzysz własny model selfStart, zobacz\n"
+"  \"help(selfStart)\"\n"
+"dla nowej formy atrybutu \"initial\"."
 
 # nlme/R/nlsList.R: 148
 # stop("missing call attribute in \"nlsList\" object")
@@ -1171,7 +1170,7 @@ msgstr "brakuje wywoływanego atrybutu w obiekcie klasy \"nlsList\""
 # nlme/R/pdMat.R: 1938
 # stop("cannot access the matrix of uninitialized objects")
 msgid "cannot access the matrix of uninitialized objects"
-msgstr "nie można uzyskać dostępu do macierzy niezainicjalizowanych obiektów"
+msgstr "nie można uzyskać dostępu do macierzy niezainicjowanych obiektów"
 
 msgid "ignoring argument 'form'"
 msgstr "ignorowanie argumentu 'form'"
@@ -1234,8 +1233,7 @@ msgstr "nie wiadomo jak uzyskać ograniczone współczynniki"
 # stop("cannot access the number of columns of uninitialized objects without names")
 msgid ""
 "cannot access the number of columns of uninitialized objects without names"
-msgstr ""
-"nie można uzyskać liczby kolumn niezainicjalizowanych obiektów bez nazw"
+msgstr "nie można uzyskać liczby kolumn niezainicjowanych obiektów bez nazw"
 
 # nlme/R/pdMat.R: 290
 # stop("cannot extract the log of the determinant from an uninitialized object")
@@ -1246,13 +1244,12 @@ msgstr ""
 # nlme/R/pdMat.R: 1360
 # stop("cannot extract the log of the determinant from an uninitialized object")
 msgid "cannot extract the log of the determinant from an uninitialized object"
-msgstr ""
-"nie można wyodrębnić logarytmu macierzy z niezainicjalizowanego obiektu"
+msgstr "nie można wyodrębnić logarytmu macierzy z niezainicjowanego obiektu"
 
 # nlme/R/pdMat.R: 301
 # stop("cannot change dimensions on an initialized \"pdMat\" object")
 msgid "cannot change dimensions on an initialized \"pdMat\" object"
-msgstr "nie można zmienić wymiarów zainicjalizowanego obiektu klasy \"pdMat\""
+msgstr "nie można zmienić wymiarów niezainicjowanego obiektu klasy \"pdMat\""
 
 # nlme/R/pdMat.R: 323
 # stop(gettextf("Length of names should be %d", aux), domain = "R-nlme")
@@ -1270,7 +1267,8 @@ msgstr "przypisane nazwy nie odpowiadają permutacji poprzednich nazw"
 # nlme/R/pdMat.R: 419
 # stop("x-y data passed to 'splom()' function got botched somehow")
 msgid "x-y data to splom got botched somehow"
-msgstr "dane x-y przekazywane do funkcji 'splom()' zostały jakoś uszkodzone"
+msgstr ""
+"dane x-y przekazywane do funkcji 'splom()' zostały w jakiś sposób uszkodzone"
 
 # nlme/R/pdMat.R: 526
 # stop("cannot get the inverse of an uninitialized object")
@@ -1283,7 +1281,7 @@ msgstr "dane x-y przekazywane do funkcji 'splom()' zostały jakoś uszkodzone"
 # nlme/R/pdMat.R: 2084
 # stop("cannot get the inverse of an uninitialized object")
 msgid "cannot get the inverse of an uninitialized object"
-msgstr "nie można uzyskać odwrotności niezainicjalizowanego obiektu"
+msgstr "nie można uzyskać odwrotności niezainicjowanego obiektu"
 
 # nlme/R/pdMat.R: 612
 # stop(gettextf("an object of length %d does not match the required parameter size", length(val)), domain = "R-nlme")
@@ -1303,7 +1301,7 @@ msgstr "obiekt o długości %d nie zgadza się z wymaganym rozmiarem parametru"
 # nlme/R/pdMat.R: 1162
 # stop("cannot extract matrix from an uninitialized object")
 msgid "cannot extract matrix from an uninitialized object"
-msgstr "nie można wyodrębnić macierzy z niezainicjalizowanego obiektu"
+msgstr "nie można wyodrębnić macierzy z niezainicjowanego obiektu"
 
 # nlme/R/pdMat.R: 687
 # stop("cannot extract the inverse from an uninitialized object")
@@ -1314,7 +1312,7 @@ msgstr "nie można wyodrębnić macierzy z niezainicjalizowanego obiektu"
 # nlme/R/pdMat.R: 1510
 # stop("cannot extract the inverse from an uninitialized object")
 msgid "cannot extract the inverse from an uninitialized object"
-msgstr "nie można wyodrębnić odwrotności z niezainicjalizowanego obiektu"
+msgstr "nie można wyodrębnić odwrotności z niezainicjowanego obiektu"
 
 # nlme/R/pdMat.R: 737
 # stop(gettextf("an object of length %d does not match a Cholesky factor", length(val)), domain = "R-nlme")
@@ -1324,7 +1322,7 @@ msgstr "obiekt o długości %d nie zgadza się z czynnikiem Cholesky'ego"
 # nlme/R/pdMat.R: 1319
 # stop("cannot extract the matrix from an uninitialized object")
 msgid "cannot extract the matrix from an uninitialized object"
-msgstr "nie można wyodrębnić macierzy z niezainicjalizowanego obiektu"
+msgstr "nie można wyodrębnić macierzy z niezainicjowanego obiektu"
 
 # nlme/R/pdMat.R: 1403
 # stop("cannot extract the matrix from an uninitialized \"pdIdent\" object")
@@ -1332,8 +1330,7 @@ msgstr "nie można wyodrębnić macierzy z niezainicjalizowanego obiektu"
 # stop("cannot extract the matrix from an uninitialized \"pdIdent\" object")
 msgid "cannot extract the matrix from an uninitialized \"pdIdent\" object"
 msgstr ""
-"nie można wyodrębnić macierzy z niezainicjalizowanego obiektu klasy "
-"\"pdIdent\""
+"nie można wyodrębnić macierzy z niezainicjowanego obiektu klasy \"pdIdent\""
 
 # nlme/R/pdMat.R: 1406
 # stop("cannot extract the matrix with uninitialized dimensions")
@@ -1344,7 +1341,7 @@ msgstr ""
 # nlme/R/pdMat.R: 1620
 # stop("cannot extract the matrix with uninitialized dimensions")
 msgid "cannot extract the matrix with uninitialized dimensions"
-msgstr "nie można wyodrębnić macierzy z niezainicjalizowanymi wymiarami"
+msgstr "nie można wyodrębnić macierzy z niezainicjowanymi wymiarami"
 
 # nlme/R/pdMat.R: 1446
 # stop(gettextf("must give names when initializing %s from parameter without a formula", dQuote("pdIdent")))
@@ -1354,7 +1351,7 @@ msgid ""
 "must give names when initializing \"pdIdent\" from parameter without a "
 "formula"
 msgstr ""
-"nazwy są wymagane gdy występuje inicjalizowanie obiektu klasy \"pdIdent\" z "
+"nazwy są wymagane gdy występuje inicjowanie obiektu klasy \"pdIdent\" z "
 "parametru bez formuły"
 
 # nlme/R/pdMat.R: 1496
@@ -1370,27 +1367,26 @@ msgstr "nie można wyodrębnić wymiarów"
 # stop("cannot extract the matrix from an uninitialized \"pdCompSymm\" object")
 msgid "cannot extract the matrix from an uninitialized \"pdCompSymm\" object"
 msgstr ""
-"nie można wyodrębnić macierzy z niezainicjalizowanego obiektu klasy "
+"nie można wyodrębnić macierzy z niezainicjowanego obiektu klasy "
 "\"pdCompSymm\""
 
 # nlme/R/pdMat.R: 1584
 # warning("initializing \"pdCompSymm\" object is not positive definite")
 msgid "initializing \"pdCompSymm\" object is not positive definite"
-msgstr "inicjalizowany obiekt klasy \"pdCompSymm\" nie jest dodatnio określony"
+msgstr "inicjowany obiekt klasy \"pdCompSymm\" nie jest dodatnio określony"
 
 msgid ""
 "must give names when initializing \"pdCompSymm\" from parameter without a "
 "formula"
 msgstr ""
-"nazwy są wymagane podczas inicjalizowania obiektu klasy \"pdCompSymm\" z "
+"nazwy są wymagane gdy występuje inicjowanie obiektu klasy \"pdCompSymm\" z "
 "parametru bez formuły"
 
 # nlme/R/pdMat.R: 1647
 # stop("cannot obtain constrained coefficients with uninitialized dimensions")
 msgid "cannot obtain constrained coefficients with uninitialized dimensions"
 msgstr ""
-"nie można uzyskać ograniczonych współczynników z niezainicjalizowanych "
-"wymiarów"
+"nie można uzyskać ograniczonych współczynników z niezainicjowanych wymiarów"
 
 # nlme/R/pdMat.R: 1702
 # stop("cannot access the matrix of object without names")
@@ -1456,7 +1452,7 @@ msgstr "formuła jest wymagana, gdy nie podano nazw"
 # nlme/R/pdMat.R: 1895
 # stop("must give names when initializing from matrix or parameter")
 msgid "must give names when initializing from matrix or parameter"
-msgstr "nazwy są wymagane, gdy następuje inicjowanie z macierzy lub parametru"
+msgstr "nazwy są wymagane, gdy występuje inicjowanie z macierzy lub parametru"
 
 # nlme/R/pdMat.R: 1900
 # stop("all elements must have names when any has names")
@@ -1603,7 +1599,7 @@ msgid ""
 "formula, or a character string"
 msgstr ""
 "można stworzyć jedynie obiekt klasy \"varFunc\" z innego obiektu klasy "
-"\"varFunc\", formuły lub łańcucha tekstowego"
+"\"varFunc\", formuły lub tekstu"
 
 # nlme/R/varFunc.R: 64
 # stop("cannot extract parameters of uninitialized object")
@@ -1645,9 +1641,8 @@ msgstr "wszystkie zmienne użyte w 'formula' muszą być w 'data'"
 
 # nlme/R/groupedData.R: 219
 # warning("'subset' ignored with single grouping factor")
-#, fuzzy
 msgid "ignoring initial values (no grouping factor)"
-msgstr "argument 'subset' został zignorowany z jednym czynnikem grupującym"
+msgstr "ignorowanie wartości początkowych (brak czynnika grupującego)"
 
 # nlme/R/varFunc.R: 266
 # stop("initial values must have group names in 'varIdent'")
@@ -1784,9 +1779,8 @@ msgstr "%s musi posiadać nazwy grup w 'varConstPower'"
 
 # nlme/R/varFunc.R: 920
 # stop("constant in \"varConstPower\" structure must be > 0")
-#, fuzzy
 msgid "constant in \"varConstProp\" structure must be > 0"
-msgstr "stała w strukturze \"varConstPower\" musi być > 0"
+msgstr "stała w strukturze \"varConstProp\" musi być > 0"
 
 # nlme/R/varFunc.R: 1070
 # stop(gettext("initial value should be of length %d", nStratVar), domain = "R-nlme")
@@ -1802,37 +1796,37 @@ msgstr "nieistniejące nazwy grup dla początkowych wartości"
 
 # nlme/R/varFunc.R: 895
 # stop(gettextf("%s can only have names \"const\" and \"power\"", nam), domain = "R-nlme")
-#, fuzzy
 msgid "%s can only have names \"const\" and \"prop\""
-msgstr "%s może posiadać jedynie nazwy \"const\" oraz \"power\""
+msgstr "%s może posiadać jedynie nazwy \"const\" oraz \"prop\""
 
 # nlme/R/varFunc.R: 914
 # stop(gettextf("%s must have group names in 'varConstPower'", nam), domain = "R-nlme")
-#, fuzzy
 msgid "%s must have group names in 'varConstProp'"
-msgstr "%s musi posiadać nazwy grup w 'varConstPower'"
+msgstr "%s musi posiadać nazwy grup w 'varConstProp'"
 
 # nlme/R/varFunc.R: 1159
 # stop("all arguments to 'varComb' must be of class \"varFunc\".")
 msgid "all arguments to 'varComb' must be of class \"varFunc\"."
 msgstr ""
 "wszystkie argumenty przekazywane do funkcji 'varComb()' muszą być obiektami "
-"klasy \"varFunc\""
+"klasy \"varFunc\"."
 
 msgid "cannot change parameter length of initialized \"varComb\" object"
 msgstr ""
-"nie można zmienić długości parametru zainicjalizowanego obiektu \"varComb\""
+"nie można zmienić długości parametru zainicjowanego obiektu \"varComb\""
 
 msgid "deviance undefined for REML fit"
-msgstr ""
+msgstr "odchylenie niezdefiniowane dla dopasowania REML"
 
 msgid "AIC undefined for REML fit"
-msgstr ""
+msgstr "AIC nie jest zdefiniowane dla dopasowania REML"
 
 msgid ""
 "not (yet) implemented.  Contributions are welcome; use intervals() instead "
 "(for now)"
 msgstr ""
+"(jeszcze) niezaimplementowane.   Wkłady są mile widziane; użyj w zamian "
+"'intervals()' (na razie)"
 
 # nlme/R/gls.R: 459
 # stop(sprintf(ngettext(sum(noMatch),
@@ -1887,9 +1881,9 @@ msgstr[2] "efekty %s nie zostały dopasowane"
 
 msgid "supplied %d starting value, need %d"
 msgid_plural "supplied %d starting values, need %d"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "dostarczono %d wartość początkową, potrzeba %d"
+msgstr[1] "dostarczono %d wartości początkowe, potrzeba %d"
+msgstr[2] "dostarczono %d wartości początkowych, potrzeba %d"
 
 msgid "%s not found in data"
 msgid_plural "%s not found in data"
